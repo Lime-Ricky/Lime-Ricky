@@ -21,6 +21,10 @@ https://doi.org/10.5281/zenodo.21682623
 
 The paper provides theoretical motivation for the AAP engineering hypothesis, but the proposed agent research does not require acceptance of its claims about consciousness.
 
+Smith, S. (2026). Active Self-Presence: Consciousness as a Temporally Extended Self-World Process — A Constitutive Unification Hypothesis. Zenodo. https://doi.org/10.5281/zenodo.22146691
+
+
+
 Prior Technical Work
 
 I previously conducted small-scale software benchmarking of two experimental frame-processing approaches, PFRP and DIFE. This work involved Python-based implementation, controlled baseline comparisons, numerical evaluation, media-processing tools, and documentation of negative or inconclusive results.
